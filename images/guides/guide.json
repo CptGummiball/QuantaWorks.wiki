@@ -1,0 +1,1161 @@
+[
+ {
+  "name": "foundry",
+  "structure": "quantaworks:foundry",
+  "formed": true,
+  "state": "formed",
+  "size": [
+   5,
+   5,
+   5
+  ],
+  "controller": "quantaworks:foundry_controller",
+  "final": "quantaworks-guide-foundry-final.png",
+  "legend": {
+   "A": "quantaworks:refractory_bricks",
+   "B": "quantaworks:industrial_viewport",
+   "C": "quantaworks:foundry_controller",
+   "D": "quantaworks:item_input_port",
+   "E": "quantaworks:item_output_port",
+   "F": "quantaworks:induction_coil",
+   "G": "quantaworks:energy_hatch_t2",
+   "H": "quantaworks:gas_input_port",
+   "I": "quantaworks:casting_basin"
+  },
+  "totals": {
+   "quantaworks:casting_basin": 3,
+   "quantaworks:energy_hatch_t2": 1,
+   "quantaworks:foundry_controller": 1,
+   "quantaworks:gas_input_port": 1,
+   "quantaworks:induction_coil": 6,
+   "quantaworks:industrial_viewport": 8,
+   "quantaworks:item_input_port": 1,
+   "quantaworks:item_output_port": 1,
+   "quantaworks:refractory_bricks": 76
+  },
+  "steps": [
+   {
+    "label": "Layer 1",
+    "shot": "quantaworks-guide-foundry-01.png",
+    "from": 1,
+    "to": 1,
+    "blocks": {
+     "quantaworks:refractory_bricks": 25
+    },
+    "grid": [
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA"
+    ]
+   },
+   {
+    "label": "Layer 2",
+    "shot": "quantaworks-guide-foundry-02.png",
+    "from": 2,
+    "to": 2,
+    "blocks": {
+     "quantaworks:casting_basin": 3,
+     "quantaworks:foundry_controller": 1,
+     "quantaworks:gas_input_port": 1,
+     "quantaworks:induction_coil": 2,
+     "quantaworks:industrial_viewport": 2,
+     "quantaworks:item_input_port": 1,
+     "quantaworks:item_output_port": 1,
+     "quantaworks:refractory_bricks": 5
+    },
+    "grid": [
+     "AIIIA",
+     "H...A",
+     "F...F",
+     "D...E",
+     "ABCBA"
+    ]
+   },
+   {
+    "label": "Layers 3\u20134 (identical)",
+    "shot": "quantaworks-guide-foundry-03.png",
+    "from": 3,
+    "to": 4,
+    "blocks": {
+     "quantaworks:induction_coil": 4,
+     "quantaworks:industrial_viewport": 6,
+     "quantaworks:refractory_bricks": 22
+    },
+    "grid": [
+     "AAAAA",
+     "A...A",
+     "F...F",
+     "A...A",
+     "ABBBA"
+    ]
+   },
+   {
+    "label": "Layer 5",
+    "shot": "quantaworks-guide-foundry-04.png",
+    "from": 5,
+    "to": 5,
+    "blocks": {
+     "quantaworks:energy_hatch_t2": 1,
+     "quantaworks:refractory_bricks": 24
+    },
+    "grid": [
+     "AAAAA",
+     "AAAAA",
+     "AAGAA",
+     "AAAAA",
+     "AAAAA"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "assembly_complex",
+  "structure": "quantaworks:assembly_complex",
+  "formed": true,
+  "state": "formed",
+  "size": [
+   5,
+   4,
+   12
+  ],
+  "controller": "quantaworks:assembly_complex_controller",
+  "final": "quantaworks-guide-assembly_complex-final.png",
+  "legend": {
+   "A": "quantaworks:industrial_casing",
+   "B": "quantaworks:industrial_viewport",
+   "C": "quantaworks:assembly_complex_controller",
+   "D": "quantaworks:item_input_port",
+   "E": "quantaworks:station_robot_arm",
+   "F": "quantaworks:conveyor",
+   "G": "quantaworks:pattern_library",
+   "H": "quantaworks:fluid_input_port",
+   "I": "quantaworks:station_press",
+   "J": "quantaworks:station_laser_welder",
+   "K": "quantaworks:energy_hatch_t2",
+   "L": "quantaworks:station_soldering",
+   "M": "quantaworks:station_inspection",
+   "N": "quantaworks:item_output_port"
+  },
+  "totals": {
+   "quantaworks:assembly_complex_controller": 1,
+   "quantaworks:conveyor": 10,
+   "quantaworks:energy_hatch_t2": 1,
+   "quantaworks:fluid_input_port": 1,
+   "quantaworks:industrial_casing": 169,
+   "quantaworks:industrial_viewport": 5,
+   "quantaworks:item_input_port": 1,
+   "quantaworks:item_output_port": 1,
+   "quantaworks:pattern_library": 1,
+   "quantaworks:station_inspection": 1,
+   "quantaworks:station_laser_welder": 1,
+   "quantaworks:station_press": 1,
+   "quantaworks:station_robot_arm": 1,
+   "quantaworks:station_soldering": 1
+  },
+  "steps": [
+   {
+    "label": "Layer 1",
+    "shot": "quantaworks-guide-assembly_complex-01.png",
+    "from": 1,
+    "to": 1,
+    "blocks": {
+     "quantaworks:industrial_casing": 60
+    },
+    "grid": [
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA"
+    ]
+   },
+   {
+    "label": "Layer 2",
+    "shot": "quantaworks-guide-assembly_complex-02.png",
+    "from": 2,
+    "to": 2,
+    "blocks": {
+     "quantaworks:assembly_complex_controller": 1,
+     "quantaworks:conveyor": 10,
+     "quantaworks:fluid_input_port": 1,
+     "quantaworks:industrial_casing": 24,
+     "quantaworks:industrial_viewport": 2,
+     "quantaworks:item_input_port": 1,
+     "quantaworks:item_output_port": 1,
+     "quantaworks:station_inspection": 1,
+     "quantaworks:station_laser_welder": 1,
+     "quantaworks:station_press": 1,
+     "quantaworks:station_robot_arm": 1,
+     "quantaworks:station_soldering": 1
+    },
+    "grid": [
+     "AAAAA",
+     "A.F.N",
+     "AMF.A",
+     "A.F.A",
+     "ALF.A",
+     "A.F.A",
+     "AJF.A",
+     "A.F.A",
+     "AIF.A",
+     "H.F.A",
+     "DEF.A",
+     "ABCBA"
+    ]
+   },
+   {
+    "label": "Layer 3",
+    "shot": "quantaworks-guide-assembly_complex-03.png",
+    "from": 3,
+    "to": 3,
+    "blocks": {
+     "quantaworks:industrial_casing": 26,
+     "quantaworks:industrial_viewport": 3,
+     "quantaworks:pattern_library": 1
+    },
+    "grid": [
+     "AAAAA",
+     "A...A",
+     "A...A",
+     "A...A",
+     "A...A",
+     "A...A",
+     "A...A",
+     "A...A",
+     "A...A",
+     "A...A",
+     "A...G",
+     "ABBBA"
+    ]
+   },
+   {
+    "label": "Layer 4",
+    "shot": "quantaworks-guide-assembly_complex-04.png",
+    "from": 4,
+    "to": 4,
+    "blocks": {
+     "quantaworks:energy_hatch_t2": 1,
+     "quantaworks:industrial_casing": 59
+    },
+    "grid": [
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAKAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "matter_reconstructor",
+  "structure": "quantaworks:matter_reconstructor",
+  "formed": true,
+  "state": "formed",
+  "size": [
+   7,
+   7,
+   11
+  ],
+  "controller": "quantaworks:matter_reconstructor_controller",
+  "final": "quantaworks-guide-matter_reconstructor-final.png",
+  "legend": {
+   "A": "quantaworks:precision_casing",
+   "B": "quantaworks:matter_reconstructor_controller",
+   "C": "quantaworks:pattern_scanner",
+   "D": "quantaworks:item_input_port",
+   "E": "quantaworks:industrial_viewport",
+   "F": "quantaworks:dissolution_chamber",
+   "G": "quantaworks:matter_conduit",
+   "H": "quantaworks:energy_hatch_t2",
+   "I": "quantaworks:item_output_port",
+   "J": "quantaworks:reconstruction_chamber"
+  },
+  "totals": {
+   "quantaworks:dissolution_chamber": 1,
+   "quantaworks:energy_hatch_t2": 2,
+   "quantaworks:industrial_viewport": 14,
+   "quantaworks:item_input_port": 1,
+   "quantaworks:item_output_port": 1,
+   "quantaworks:matter_conduit": 5,
+   "quantaworks:matter_reconstructor_controller": 1,
+   "quantaworks:pattern_scanner": 1,
+   "quantaworks:precision_casing": 294,
+   "quantaworks:reconstruction_chamber": 1
+  },
+  "steps": [
+   {
+    "label": "Layer 1",
+    "shot": "quantaworks-guide-matter_reconstructor-01.png",
+    "from": 1,
+    "to": 1,
+    "blocks": {
+     "quantaworks:precision_casing": 77
+    },
+    "grid": [
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA"
+    ]
+   },
+   {
+    "label": "Layer 2",
+    "shot": "quantaworks-guide-matter_reconstructor-02.png",
+    "from": 2,
+    "to": 2,
+    "blocks": {
+     "quantaworks:matter_reconstructor_controller": 1,
+     "quantaworks:precision_casing": 31
+    },
+    "grid": [
+     "AAAAAAA",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "AAABAAA"
+    ]
+   },
+   {
+    "label": "Layer 3",
+    "shot": "quantaworks-guide-matter_reconstructor-03.png",
+    "from": 3,
+    "to": 3,
+    "blocks": {
+     "quantaworks:item_input_port": 1,
+     "quantaworks:item_output_port": 1,
+     "quantaworks:pattern_scanner": 1,
+     "quantaworks:precision_casing": 29
+    },
+    "grid": [
+     "AAAAAAA",
+     "A.....A",
+     "A.....I",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "D.....A",
+     "A.....A",
+     "AAAACAA"
+    ]
+   },
+   {
+    "label": "Layer 4",
+    "shot": "quantaworks-guide-matter_reconstructor-04.png",
+    "from": 4,
+    "to": 4,
+    "blocks": {
+     "quantaworks:dissolution_chamber": 1,
+     "quantaworks:industrial_viewport": 14,
+     "quantaworks:matter_conduit": 5,
+     "quantaworks:precision_casing": 18,
+     "quantaworks:reconstruction_chamber": 1
+    },
+    "grid": [
+     "AAAAAAA",
+     "A.....A",
+     "E..J..E",
+     "E..G..E",
+     "E..G..E",
+     "E..G..E",
+     "E..G..E",
+     "E..G..E",
+     "E..F..E",
+     "A.....A",
+     "AAAAAAA"
+    ]
+   },
+   {
+    "label": "Layers 5\u20136 (identical)",
+    "shot": "quantaworks-guide-matter_reconstructor-05.png",
+    "from": 5,
+    "to": 6,
+    "blocks": {
+     "quantaworks:precision_casing": 64
+    },
+    "grid": [
+     "AAAAAAA",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "AAAAAAA"
+    ]
+   },
+   {
+    "label": "Layer 7",
+    "shot": "quantaworks-guide-matter_reconstructor-06.png",
+    "from": 7,
+    "to": 7,
+    "blocks": {
+     "quantaworks:energy_hatch_t2": 2,
+     "quantaworks:precision_casing": 75
+    },
+    "grid": [
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAHAHAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "deep_core",
+  "structure": "quantaworks:deep_core",
+  "formed": true,
+  "state": "formed",
+  "size": [
+   7,
+   12,
+   7
+  ],
+  "controller": "quantaworks:deep_core_controller",
+  "final": "quantaworks-guide-deep_core-final.png",
+  "legend": {
+   "A": "quantaworks:precision_casing",
+   "B": "quantaworks:item_input_port",
+   "C": "quantaworks:deep_core_controller",
+   "D": "quantaworks:item_output_port",
+   "E": "quantaworks:industrial_viewport",
+   "F": "quantaworks:derrick_frame",
+   "G": "quantaworks:energy_hatch_t2",
+   "H": "quantaworks:fluid_input_port",
+   "I": "quantaworks:wellhead",
+   "J": "quantaworks:rod_bearing"
+  },
+  "totals": {
+   "quantaworks:deep_core_controller": 1,
+   "quantaworks:derrick_frame": 160,
+   "quantaworks:energy_hatch_t2": 2,
+   "quantaworks:fluid_input_port": 1,
+   "quantaworks:industrial_viewport": 15,
+   "quantaworks:item_input_port": 1,
+   "quantaworks:item_output_port": 1,
+   "quantaworks:precision_casing": 157,
+   "quantaworks:rod_bearing": 1,
+   "quantaworks:wellhead": 1
+  },
+  "steps": [
+   {
+    "label": "Layer 1",
+    "shot": "quantaworks-guide-deep_core-01.png",
+    "from": 1,
+    "to": 1,
+    "blocks": {
+     "quantaworks:precision_casing": 49
+    },
+    "grid": [
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA"
+    ]
+   },
+   {
+    "label": "Layer 2",
+    "shot": "quantaworks-guide-deep_core-02.png",
+    "from": 2,
+    "to": 2,
+    "blocks": {
+     "quantaworks:deep_core_controller": 1,
+     "quantaworks:energy_hatch_t2": 2,
+     "quantaworks:fluid_input_port": 1,
+     "quantaworks:item_input_port": 1,
+     "quantaworks:item_output_port": 1,
+     "quantaworks:precision_casing": 18,
+     "quantaworks:wellhead": 1
+    },
+    "grid": [
+     "AAAAAAA",
+     "A.....A",
+     "A.....G",
+     "H..I..A",
+     "A.....G",
+     "A.....A",
+     "ABACADA"
+    ]
+   },
+   {
+    "label": "Layer 3",
+    "shot": "quantaworks-guide-deep_core-03.png",
+    "from": 3,
+    "to": 3,
+    "blocks": {
+     "quantaworks:industrial_viewport": 15,
+     "quantaworks:precision_casing": 9
+    },
+    "grid": [
+     "AAAAAAA",
+     "E.....E",
+     "E.....E",
+     "E.....E",
+     "E.....E",
+     "E.....E",
+     "AEEEEEA"
+    ]
+   },
+   {
+    "label": "Layers 4\u201310 (identical)",
+    "shot": "quantaworks-guide-deep_core-04.png",
+    "from": 4,
+    "to": 10,
+    "blocks": {
+     "quantaworks:derrick_frame": 140,
+     "quantaworks:precision_casing": 28
+    },
+    "grid": [
+     "AFFFFFA",
+     "F.....F",
+     "F.....F",
+     "F.....F",
+     "F.....F",
+     "F.....F",
+     "AFFFFFA"
+    ]
+   },
+   {
+    "label": "Layer 11",
+    "shot": "quantaworks-guide-deep_core-05.png",
+    "from": 11,
+    "to": 11,
+    "blocks": {
+     "quantaworks:derrick_frame": 20,
+     "quantaworks:precision_casing": 4,
+     "quantaworks:rod_bearing": 1
+    },
+    "grid": [
+     "AFFFFFA",
+     "F.....F",
+     "F.....F",
+     "F..J..F",
+     "F.....F",
+     "F.....F",
+     "AFFFFFA"
+    ]
+   },
+   {
+    "label": "Layer 12",
+    "shot": "quantaworks-guide-deep_core-06.png",
+    "from": 12,
+    "to": 12,
+    "blocks": {
+     "quantaworks:precision_casing": 49
+    },
+    "grid": [
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "quantum_facility",
+  "structure": "quantaworks:quantum_facility",
+  "formed": true,
+  "state": "formed",
+  "size": [
+   9,
+   9,
+   9
+  ],
+  "controller": "quantaworks:quantum_facility_controller",
+  "final": "quantaworks-guide-quantum_facility-final.png",
+  "legend": {
+   "A": "quantaworks:quantum_casing",
+   "B": "quantaworks:industrial_viewport",
+   "C": "quantaworks:item_input_port",
+   "D": "quantaworks:quantum_facility_controller",
+   "E": "quantaworks:fluid_input_port",
+   "F": "quantaworks:item_output_port",
+   "G": "quantaworks:field_coil",
+   "H": "quantaworks:fabrication_core",
+   "I": "quantaworks:energy_hatch_t2"
+  },
+  "totals": {
+   "quantaworks:energy_hatch_t2": 2,
+   "quantaworks:fabrication_core": 1,
+   "quantaworks:field_coil": 24,
+   "quantaworks:fluid_input_port": 1,
+   "quantaworks:industrial_viewport": 46,
+   "quantaworks:item_input_port": 1,
+   "quantaworks:item_output_port": 1,
+   "quantaworks:quantum_casing": 334,
+   "quantaworks:quantum_facility_controller": 1
+  },
+  "steps": [
+   {
+    "label": "Layer 1",
+    "shot": "quantaworks-guide-quantum_facility-01.png",
+    "from": 1,
+    "to": 1,
+    "blocks": {
+     "quantaworks:quantum_casing": 81
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA"
+    ]
+   },
+   {
+    "label": "Layer 2",
+    "shot": "quantaworks-guide-quantum_facility-02.png",
+    "from": 2,
+    "to": 2,
+    "blocks": {
+     "quantaworks:fluid_input_port": 1,
+     "quantaworks:industrial_viewport": 4,
+     "quantaworks:item_input_port": 1,
+     "quantaworks:item_output_port": 1,
+     "quantaworks:quantum_casing": 24,
+     "quantaworks:quantum_facility_controller": 1
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......F",
+     "ABBCDEBBA"
+    ]
+   },
+   {
+    "label": "Layers 3\u20134 (identical)",
+    "shot": "quantaworks-guide-quantum_facility-03.png",
+    "from": 3,
+    "to": 4,
+    "blocks": {
+     "quantaworks:industrial_viewport": 14,
+     "quantaworks:quantum_casing": 50
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "ABBBBBBBA"
+    ]
+   },
+   {
+    "label": "Layer 5",
+    "shot": "quantaworks-guide-quantum_facility-04.png",
+    "from": 5,
+    "to": 5,
+    "blocks": {
+     "quantaworks:fabrication_core": 1,
+     "quantaworks:field_coil": 24,
+     "quantaworks:industrial_viewport": 7,
+     "quantaworks:quantum_casing": 25
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "AGGGGGGGA",
+     "AG.....GA",
+     "AG.....GA",
+     "AG..H..GA",
+     "AG.....GA",
+     "AG.....GA",
+     "AGGGGGGGA",
+     "ABBBBBBBA"
+    ]
+   },
+   {
+    "label": "Layers 6\u20138 (identical)",
+    "shot": "quantaworks-guide-quantum_facility-05.png",
+    "from": 6,
+    "to": 8,
+    "blocks": {
+     "quantaworks:industrial_viewport": 21,
+     "quantaworks:quantum_casing": 75
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "ABBBBBBBA"
+    ]
+   },
+   {
+    "label": "Layer 9",
+    "shot": "quantaworks-guide-quantum_facility-06.png",
+    "from": 9,
+    "to": 9,
+    "blocks": {
+     "quantaworks:energy_hatch_t2": 2,
+     "quantaworks:quantum_casing": 79
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAIAIAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "particle_facility",
+  "structure": "quantaworks:particle_facility",
+  "formed": true,
+  "state": "formed",
+  "size": [
+   9,
+   3,
+   9
+  ],
+  "controller": "quantaworks:particle_facility_controller",
+  "final": "quantaworks-guide-particle_facility-final.png",
+  "legend": {
+   "A": "quantaworks:precision_casing",
+   "B": "quantaworks:industrial_viewport",
+   "C": "quantaworks:gas_input_port",
+   "D": "quantaworks:item_input_port",
+   "E": "quantaworks:particle_facility_controller",
+   "F": "quantaworks:item_output_port",
+   "G": "quantaworks:fluid_input_port",
+   "H": "quantaworks:deflection_magnet",
+   "I": "quantaworks:accelerator_cavity",
+   "J": "quantaworks:beam_pipe",
+   "K": "quantaworks:particle_target",
+   "L": "quantaworks:focus_magnet",
+   "M": "quantaworks:energy_hatch_t2"
+  },
+  "totals": {
+   "quantaworks:accelerator_cavity": 5,
+   "quantaworks:beam_pipe": 9,
+   "quantaworks:deflection_magnet": 4,
+   "quantaworks:energy_hatch_t2": 2,
+   "quantaworks:fluid_input_port": 1,
+   "quantaworks:focus_magnet": 5,
+   "quantaworks:gas_input_port": 1,
+   "quantaworks:industrial_viewport": 27,
+   "quantaworks:item_input_port": 1,
+   "quantaworks:item_output_port": 1,
+   "quantaworks:particle_facility_controller": 1,
+   "quantaworks:particle_target": 1,
+   "quantaworks:precision_casing": 158
+  },
+  "steps": [
+   {
+    "label": "Layer 1",
+    "shot": "quantaworks-guide-particle_facility-01.png",
+    "from": 1,
+    "to": 1,
+    "blocks": {
+     "quantaworks:precision_casing": 72
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAA...AAA",
+     "AAA...AAA",
+     "AAA...AAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA"
+    ]
+   },
+   {
+    "label": "Layer 2",
+    "shot": "quantaworks-guide-particle_facility-02.png",
+    "from": 2,
+    "to": 2,
+    "blocks": {
+     "quantaworks:accelerator_cavity": 5,
+     "quantaworks:beam_pipe": 9,
+     "quantaworks:deflection_magnet": 4,
+     "quantaworks:fluid_input_port": 1,
+     "quantaworks:focus_magnet": 5,
+     "quantaworks:gas_input_port": 1,
+     "quantaworks:industrial_viewport": 27,
+     "quantaworks:item_input_port": 1,
+     "quantaworks:item_output_port": 1,
+     "quantaworks:particle_facility_controller": 1,
+     "quantaworks:particle_target": 1,
+     "quantaworks:precision_casing": 16
+    },
+    "grid": [
+     "BBBBBBBBB",
+     "BHJIJLJHB",
+     "BLAAAAAIB",
+     "BJA...AJB",
+     "BIA...ALB",
+     "BJA...AJB",
+     "BLAAAAAIB",
+     "BHIJKLJHB",
+     "BBCDEFGBB"
+    ]
+   },
+   {
+    "label": "Layer 3",
+    "shot": "quantaworks-guide-particle_facility-03.png",
+    "from": 3,
+    "to": 3,
+    "blocks": {
+     "quantaworks:energy_hatch_t2": 2,
+     "quantaworks:precision_casing": 70
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAA...AAA",
+     "AAA...AAA",
+     "AAA...AAA",
+     "AAAAAAAAA",
+     "AAAMAMAAA",
+     "AAAAAAAAA"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "agricultural_facility",
+  "structure": "quantaworks:agricultural_facility",
+  "formed": true,
+  "state": "formed",
+  "size": [
+   9,
+   4,
+   9
+  ],
+  "controller": "quantaworks:agricultural_facility_controller",
+  "final": "quantaworks-guide-agricultural_facility-final.png",
+  "legend": {
+   "A": "quantaworks:industrial_casing",
+   "B": "quantaworks:industrial_viewport",
+   "C": "quantaworks:agricultural_facility_controller",
+   "D": "quantaworks:item_input_port",
+   "E": "quantaworks:planter_bed",
+   "F": "quantaworks:item_output_port",
+   "G": "quantaworks:grow_light",
+   "H": "quantaworks:fluid_input_port",
+   "I": "quantaworks:energy_hatch_t2",
+   "J": "quantaworks:harvest_bridge"
+  },
+  "totals": {
+   "quantaworks:agricultural_facility_controller": 1,
+   "quantaworks:energy_hatch_t2": 1,
+   "quantaworks:fluid_input_port": 1,
+   "quantaworks:grow_light": 4,
+   "quantaworks:harvest_bridge": 1,
+   "quantaworks:industrial_casing": 203,
+   "quantaworks:industrial_viewport": 13,
+   "quantaworks:item_input_port": 1,
+   "quantaworks:item_output_port": 1,
+   "quantaworks:planter_bed": 49
+  },
+  "steps": [
+   {
+    "label": "Layer 1",
+    "shot": "quantaworks-guide-agricultural_facility-01.png",
+    "from": 1,
+    "to": 1,
+    "blocks": {
+     "quantaworks:industrial_casing": 81
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA",
+     "AAAAAAAAA"
+    ]
+   },
+   {
+    "label": "Layer 2",
+    "shot": "quantaworks-guide-agricultural_facility-02.png",
+    "from": 2,
+    "to": 2,
+    "blocks": {
+     "quantaworks:agricultural_facility_controller": 1,
+     "quantaworks:energy_hatch_t2": 1,
+     "quantaworks:fluid_input_port": 1,
+     "quantaworks:industrial_casing": 21,
+     "quantaworks:industrial_viewport": 6,
+     "quantaworks:item_input_port": 1,
+     "quantaworks:item_output_port": 1,
+     "quantaworks:planter_bed": 49
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "AEEEEEEEA",
+     "AEEEEEEEA",
+     "AEEEEEEEA",
+     "AEEEEEEEA",
+     "AEEEEEEEA",
+     "HEEEEEEEI",
+     "DEEEEEEEF",
+     "ABBBCBBBA"
+    ]
+   },
+   {
+    "label": "Layer 3",
+    "shot": "quantaworks-guide-agricultural_facility-03.png",
+    "from": 3,
+    "to": 3,
+    "blocks": {
+     "quantaworks:harvest_bridge": 1,
+     "quantaworks:industrial_casing": 24,
+     "quantaworks:industrial_viewport": 7
+    },
+    "grid": [
+     "AAAAJAAAA",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "A.......A",
+     "ABBBBBBBA"
+    ]
+   },
+   {
+    "label": "Layer 4",
+    "shot": "quantaworks-guide-agricultural_facility-04.png",
+    "from": 4,
+    "to": 4,
+    "blocks": {
+     "quantaworks:grow_light": 4,
+     "quantaworks:industrial_casing": 77
+    },
+    "grid": [
+     "AAAAAAAAA",
+     "AGAAAAAAA",
+     "AAAAAAAAA",
+     "AAAGAAAAA",
+     "AAAAAAAAA",
+     "AAAAAGAAA",
+     "AAAAAAAAA",
+     "AAAAAAAGA",
+     "AAAAAAAAA"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "chemical_plant",
+  "structure": "quantaworks:chemical_plant",
+  "formed": true,
+  "state": "formed",
+  "size": [
+   7,
+   6,
+   7
+  ],
+  "controller": "quantaworks:chemical_plant_controller",
+  "final": "quantaworks-guide-chemical_plant-final.png",
+  "legend": {
+   "A": "quantaworks:industrial_casing",
+   "B": "quantaworks:industrial_viewport",
+   "C": "quantaworks:chemical_plant_controller",
+   "D": "quantaworks:item_input_port",
+   "E": "quantaworks:item_output_port",
+   "F": "quantaworks:fluid_input_port",
+   "G": "quantaworks:reactor_column",
+   "H": "quantaworks:fluid_output_port",
+   "I": "quantaworks:gas_input_port",
+   "J": "quantaworks:gas_output_port",
+   "K": "quantaworks:energy_hatch_t2"
+  },
+  "totals": {
+   "quantaworks:chemical_plant_controller": 1,
+   "quantaworks:energy_hatch_t2": 1,
+   "quantaworks:fluid_input_port": 1,
+   "quantaworks:fluid_output_port": 1,
+   "quantaworks:gas_input_port": 1,
+   "quantaworks:gas_output_port": 1,
+   "quantaworks:industrial_casing": 167,
+   "quantaworks:industrial_viewport": 19,
+   "quantaworks:item_input_port": 1,
+   "quantaworks:item_output_port": 1,
+   "quantaworks:reactor_column": 12
+  },
+  "steps": [
+   {
+    "label": "Layer 1",
+    "shot": "quantaworks-guide-chemical_plant-01.png",
+    "from": 1,
+    "to": 1,
+    "blocks": {
+     "quantaworks:industrial_casing": 49
+    },
+    "grid": [
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA"
+    ]
+   },
+   {
+    "label": "Layer 2",
+    "shot": "quantaworks-guide-chemical_plant-02.png",
+    "from": 2,
+    "to": 2,
+    "blocks": {
+     "quantaworks:chemical_plant_controller": 1,
+     "quantaworks:fluid_input_port": 1,
+     "quantaworks:fluid_output_port": 1,
+     "quantaworks:gas_input_port": 1,
+     "quantaworks:gas_output_port": 1,
+     "quantaworks:industrial_casing": 13,
+     "quantaworks:industrial_viewport": 4,
+     "quantaworks:item_input_port": 1,
+     "quantaworks:item_output_port": 1,
+     "quantaworks:reactor_column": 4
+    },
+    "grid": [
+     "AAAAAAA",
+     "A.....A",
+     "A.G.G.A",
+     "I.....J",
+     "F.G.G.H",
+     "D.....E",
+     "ABBCBBA"
+    ]
+   },
+   {
+    "label": "Layers 3\u20134 (identical)",
+    "shot": "quantaworks-guide-chemical_plant-03.png",
+    "from": 3,
+    "to": 4,
+    "blocks": {
+     "quantaworks:industrial_casing": 38,
+     "quantaworks:industrial_viewport": 10,
+     "quantaworks:reactor_column": 8
+    },
+    "grid": [
+     "AAAAAAA",
+     "A.....A",
+     "A.G.G.A",
+     "A.....A",
+     "A.G.G.A",
+     "A.....A",
+     "ABBBBBA"
+    ]
+   },
+   {
+    "label": "Layer 5",
+    "shot": "quantaworks-guide-chemical_plant-04.png",
+    "from": 5,
+    "to": 5,
+    "blocks": {
+     "quantaworks:industrial_casing": 19,
+     "quantaworks:industrial_viewport": 5
+    },
+    "grid": [
+     "AAAAAAA",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "A.....A",
+     "ABBBBBA"
+    ]
+   },
+   {
+    "label": "Layer 6",
+    "shot": "quantaworks-guide-chemical_plant-05.png",
+    "from": 6,
+    "to": 6,
+    "blocks": {
+     "quantaworks:energy_hatch_t2": 1,
+     "quantaworks:industrial_casing": 48
+    },
+    "grid": [
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAKAAA",
+     "AAAAAAA",
+     "AAAAAAA",
+     "AAAAAAA"
+    ]
+   }
+  ]
+ }
+]
